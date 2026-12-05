@@ -25,6 +25,8 @@ These projects are retained as a learning archive. They use historical datasets 
 | [Twitter Hate-Speech Classification](<Twitter Sentiment Analysis - NLP/>) | NLP | Classify racist/sexist content in tweets |
 | [Water Quality Classification](<Water Quality Classification/>) | Classification | Predict the dataset's potability label |
 | [Wine Quality Prediction](<Wine Quality Prediction Analysis - Classification/>) | Classification | Classify wine quality from physicochemical features |
+| [Audio Learning](audio-learning/) | Audio / signal processing | Explore audio-processing concepts in notebooks |
+| [ML Algorithms by Hand](ml-algorithms-by-hand/) | ML fundamentals | Implement linear, regularized and tree-based models with visual explanations |
 
 ## Repository structure
 
